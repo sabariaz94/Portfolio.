@@ -119,8 +119,8 @@ export default function Portfolio() {
             </div>
             <div className="md:w-1/3 flex justify-center relative">
               <div className="relative group">
-                <Image
-                  src="/images/Image1.jpg"
+               <img
+                  src="https://ecs-production-assets-598a16de.recognizeapp.com/assets/pages/home-index/2025/hero/woman-laptop-11675179214233f9a1123f9bf062d065782b803898867fe310b734e57fcab7c9.png"
                   alt="Portrait of a professional MERN stack developer"
                   width={320}
                   height={320}
@@ -515,3 +515,4 @@ export default function Portfolio() {
 </footer>
     </div>
 ); </> ); }
+
